@@ -1,0 +1,20 @@
+# Creating Your First Block
+
+## Purpose
+This tutorial demonstrates how to create and use an Embedded Python Block in GNU Radio Companion.
+
+## Blocks Used
+- Variable
+- Signal Source
+- Throttle
+- Embedded Python Block
+- QT GUI Frequency Sink
+- QT GUI Time Sink
+
+## Result
+The Embedded Python Block processed the input signal using custom Python code. The output waveform was displayed successfully in the QT GUI sinks, showing that the custom block worked inside the flowgraph.
+
+## Files
+- creating_your_first_block.grc
+- creating_your_first_block.py
+- result.png

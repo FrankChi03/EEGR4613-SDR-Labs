@@ -1,0 +1,20 @@
+# Python Variables in GRC
+
+## Purpose
+This tutorial demonstrates how Python variables are used in GNU Radio Companion. It includes examples of numbers, strings, lists, tuples, and list comprehension.
+
+## Variables Used
+- floatNumber = 3.14
+- integerNumber = 2
+- stringVariable = 'this is a string'
+- listVariable = [1, 2, 3, 3.14]
+- tupleVariable = (1, 2, 3, 3.14)
+- listComprehension = [x for x in range(10)]
+
+## Result
+This tutorial showed that GRC can store and display different Python data types using variable blocks. These variables can later be used as parameters inside other GNU Radio blocks.
+
+## Files
+- python_variables.grc
+- python_variables.py
+- result.png

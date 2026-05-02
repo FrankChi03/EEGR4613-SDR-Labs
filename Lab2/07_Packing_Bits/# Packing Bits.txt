@@ -1,0 +1,20 @@
+# Packing Bits
+
+## Purpose
+This flowgraph demonstrates how binary data can be packed and unpacked in GNU Radio Companion.
+
+## Blocks Used
+- Vector Source
+- Throttle
+- Unpacked to Packed
+- Packed to Unpacked
+- Char To Float
+- QT GUI Time Sink
+
+## Result
+The original bit pattern was packed into bytes and then unpacked back into individual bits. The time-domain result showed the recovered digital bit pattern.
+
+## Files
+- packing_bits.grc
+- packing_bits.py
+- result.png

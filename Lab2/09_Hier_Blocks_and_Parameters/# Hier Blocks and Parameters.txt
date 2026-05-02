@@ -1,0 +1,24 @@
+# Hier Blocks and Parameters
+
+## Purpose
+This tutorial demonstrates how to create and use a hierarchical block in GNU Radio Companion. A hierarchical block allows a group of blocks to be packaged as a reusable custom block.
+
+## Blocks Used
+- Parameter
+- Pad Source
+- Signal Source
+- Multiply
+- Pad Sink
+- QT GUI Frequency Sink
+- QT GUI Time Sink
+
+## Result
+A custom hierarchical block named FrequencyShifter was created and generated. The block was then used in a separate flowgraph to process a signal. The result confirmed that the custom hier block could be reused like a normal GNU Radio block.
+
+## Files
+- frequency_shifter.grc
+- FrequencyShifter.py
+- FrequencyShifter.block.yml
+- hier_blocks_and_parameters.grc
+- hier_blocks_and_parameters.py
+- result.png

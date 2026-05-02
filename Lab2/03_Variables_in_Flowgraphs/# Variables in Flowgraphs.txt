@@ -1,0 +1,19 @@
+# Variables in Flowgraphs
+
+## Purpose
+This flowgraph demonstrates how variables can be used to control block parameters in GNU Radio Companion.
+
+## Blocks Used
+- Variable
+- Signal Source
+- Throttle
+- QT GUI Frequency Sink
+- QT GUI Time Sink
+
+## Result
+A variable named `frequency` was used to control the frequency of the Signal Source. After setting the frequency variable to 4000 Hz, the frequency sink showed the signal peak near 4 kHz.
+
+## Files
+- variables_in_flowgraphs.grc
+- variables_in_flowgraphs.py
+- result.png

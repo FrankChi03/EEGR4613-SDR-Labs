@@ -1,0 +1,19 @@
+# Signal Data Types
+
+## Purpose
+This flowgraph demonstrates how different signal data types are used in GNU Radio Companion. The tutorial compares complex and float data types.
+
+## Blocks Used
+- Variable
+- Signal Source
+- Throttle
+- QT GUI Frequency Sink
+- QT GUI Time Sink
+
+## Result
+The complex signal displayed both real and imaginary components in the time-domain plot. After changing the flowgraph to float data type, the output displayed as a single real-valued waveform. This showed that connected blocks must use compatible data types.
+
+## Files
+- signal_data_types.grc
+- signal_data_types.py
+- result.png

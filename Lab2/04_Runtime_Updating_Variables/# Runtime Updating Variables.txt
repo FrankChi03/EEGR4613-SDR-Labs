@@ -1,0 +1,21 @@
+# Runtime Updating Variables
+
+## Purpose
+This flowgraph demonstrates how to update a variable while the flowgraph is running. A QT GUI Range or QT GUI Chooser block was used to control the signal frequency in real time.
+
+## Blocks Used
+- Variable
+- QT GUI Range
+- QT GUI Chooser
+- Signal Source
+- Throttle
+- QT GUI Frequency Sink
+- QT GUI Time Sink
+
+## Result
+The signal frequency was controlled while the flowgraph was running. Changing the GUI control changed the output waveform and moved the signal peak in the frequency sink.
+
+## Files
+- runtime_updating_variables.grc
+- runtime_updating_variables.py
+- result.png

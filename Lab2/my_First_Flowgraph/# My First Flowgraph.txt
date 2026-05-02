@@ -1,0 +1,19 @@
+# My First Flowgraph
+
+## Purpose
+This flowgraph demonstrates a basic sine wave signal in GNU Radio Companion. It shows how to connect a Signal Source to QT GUI sinks and display the signal in both time and frequency domains.
+
+## Blocks Used
+- Variable
+- Signal Source
+- Throttle
+- QT GUI Frequency Sink
+- QT GUI Time Sink
+
+## Result
+The flowgraph successfully generated a cosine wave. The QT GUI Time Sink displayed the waveform in the time domain, and the QT GUI Frequency Sink showed the frequency component of the signal.
+
+## Files
+- sineWaveGRC.grc
+- sineWaveFlowgraph.py
+- result.png

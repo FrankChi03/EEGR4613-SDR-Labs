@@ -1,0 +1,20 @@
+# Streams and Vectors
+
+## Purpose
+This flowgraph demonstrates the difference between streams and vectors in GNU Radio Companion. A stream sends samples one at a time, while a vector groups multiple samples together.
+
+## Blocks Used
+- Variable
+- Signal Source
+- Throttle
+- Streams to Vector
+- Vector to Stream
+- QT GUI Time Sink
+
+## Result
+The input streams were grouped into vectors and then converted back into a stream. The final time-domain result showed the expected waveform, confirming that the stream and vector conversion worked correctly.
+
+## Files
+- streams_and_vectors.grc
+- streams_and_vectors.py
+- result.png
